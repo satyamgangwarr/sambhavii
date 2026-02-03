@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖💕💗 A Special Question for Sambhavi 💗💕💖</title>
+    
+    <!-- Google Fonts - Romantic Handwritten Style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ============================================
+           🎨 CSS VARIABLES & BASE STYLES
+           ============================================ */
+        :root {
+            --pink-light: #ffd6e0;
+            --pink-medium: #ff85a2;
+            --pink-dark: #ff4d6d;
+            --purple-light: #e0aaff;
+            --purple-medium: #c77dff;
+            --red-heart: #ff1744;
+            --white: #ffffff;
+            --gold: #ffd700;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ============================================
+           🌸 BODY & BACKGROUND
+           ============================================ */
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #ffd6e0 0%, #e0aaff 50%, #c77dff 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            overflow: hidden;
+            cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff4d6d' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E") 12 12, auto;
+        }
+
+        /* Animated gradient background */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* ============================================
+           ✨ SPARKLES OVERLAY
+           ============================================ */
+        .sparkles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: var(--white);
+            border-radius: 50%;
+            animation: sparkle 3s ease-in-out infinite;
+            box-shadow: 0 0 10px var(--white), 0 0 20px var(--gold);
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+
+        /* ============================================
+           💕 FLOATING HEARTS BACKGROUND
+           ============================================ */
+        .hearts-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .floating-heart {
+            position: absolute;
+            font-size: 20px;
+            animation: floatUp 6s ease-in infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-100px) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* ============================================
+           💌 MAIN CARD STYLES
+           ============================================ */
+        .card {
+            position: relative;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.98);
+            padding: 60px 40px;
+            border-radius: 30px;
+            box-shadow: 
+                0 25px 60px rgba(255, 77, 109, 0.3),
+                0 0 100px rgba(255, 133, 162, 0.2),
+                inset 0 0 60px rgba(255, 214, 224, 0.3);
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+            animation: cardAppear 1.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+            border: 3px solid rgba(255, 133, 162, 0.3);
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        @keyframes cardAppear {
+            0% {
+                opacity: 0.5;
+                transform: scale(0.8) translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        /* Pulsing heart decoration on card */
+        .card::before {
+            content: '💖💕💖';
+            position: absolute;
+            top: -35px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 50px;
+            animation: heartPulse 1.5s ease-in-out infinite;
+        }
+
+        .card::after {
+            content: '💗💓💗';
+            position: absolute;
+            bottom: -35px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 40px;
+            animation: heartPulse 1.5s ease-in-out infinite 0.5s;
+        }
+
+        @keyframes heartPulse {
+            0%, 100% { transform: translateX(-50%) scale(1); }
+            50% { transform: translateX(-50%) scale(1.2); }
+        }
+
+        /* ============================================
+           📝 TYPOGRAPHY
+           ============================================ */
+        .greeting {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--pink-dark);
+            margin-bottom: 15px;
+            animation: fadeInUp 1s ease 0.3s forwards;
+            opacity: 1;
+        }
+
+        .message {
+            font-size: 1.2rem;
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease 0.5s forwards;
+            opacity: 1;
+        }
+
+        .question {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: var(--pink-dark);
+            margin-bottom: 35px;
+            animation: fadeInUp 1s ease 0.7s forwards;
+            opacity: 1;
+            text-shadow: 2px 2px 4px rgba(255, 77, 109, 0.2);
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============================================
+           🎀 BUTTONS CONTAINER
+           ============================================ */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease 0.9s forwards;
+            opacity: 1;
+            position: relative;
+            min-height: 60px;
+        }
+
+        /* ============================================
+           ✅ YES BUTTON
+           ============================================ */
+        .btn-yes {
+            padding: 15px 50px;
+            font-size: 1.3rem;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            background: linear-gradient(135deg, var(--pink-medium) 0%, var(--pink-dark) 100%);
+            color: white;
+            box-shadow: 
+                0 10px 30px rgba(255, 77, 109, 0.4),
+                0 0 20px rgba(255, 133, 162, 0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-yes::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                45deg,
+                transparent,
+                rgba(255, 255, 255, 0.3),
+                transparent
+            );
+            transform: rotate(45deg);
+            transition: all 0.5s ease;
+        }
+
+        .btn-yes:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 
+                0 15px 40px rgba(255, 77, 109, 0.5),
+                0 0 40px rgba(255, 133, 162, 0.4);
+        }
+
+        .btn-yes:hover::before {
+            left: 100%;
+        }
+
+        .btn-yes:active {
+            transform: scale(1.05);
+        }
+
+        /* ============================================
+           ❌ NO BUTTON (The Escaping One!)
+           ============================================ */
+        .btn-no {
+            padding: 15px 50px;
+            font-size: 1.3rem;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 600;
+            border: 2px solid var(--purple-medium);
+            border-radius: 50px;
+            cursor: pointer;
+            background: white;
+            color: var(--purple-medium);
+            transition: all 0.2s ease;
+            position: absolute;
+            z-index: 5;
+        }
+
+        .btn-no:hover {
+            animation: shake 0.3s ease;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0) rotate(0deg); }
+            25% { transform: translateX(-10px) rotate(-5deg); }
+            75% { transform: translateX(10px) rotate(5deg); }
+        }
+
+        /* ============================================
+           🎉 CELEBRATION OVERLAY
+           ============================================ */
+        .celebration {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 214, 224, 0.98) 0%, rgba(224, 170, 255, 0.98) 100%);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            flex-direction: column;
+        }
+
+        .celebration.show {
+            display: flex;
+            animation: celebrationAppear 0.8s ease forwards;
+        }
+
+        @keyframes celebrationAppear {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        .celebration-content {
+            text-align: center;
+            padding: 40px;
+            animation: bounceIn 1s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+        }
+
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .celebration h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: var(--pink-dark);
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(255, 77, 109, 0.3);
+        }
+
+        .celebration p {
+            font-size: 1.8rem;
+            color: #666;
+            margin-bottom: 15px;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .celebration .emoji-big {
+            font-size: 5rem;
+            animation: heartBeat 1s ease infinite;
+        }
+
+        @keyframes heartBeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.2); }
+        }
+
+        /* ============================================
+           🎊 CONFETTI STYLES
+           ============================================ */
+        .confetti-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1001;
+            overflow: hidden;
+        }
+
+        .confetti {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            animation: confettiFall 4s linear forwards;
+        }
+
+        @keyframes confettiFall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(720deg);
+                opacity: 0.5;
+            }
+        }
+
+        /* ============================================
+           📱 RESPONSIVE DESIGN
+           ============================================ */
+        @media (max-width: 600px) {
+            .card {
+                padding: 40px 25px;
+                margin: 20px;
+            }
+
+            .greeting {
+                font-size: 2rem;
+            }
+
+            .message {
+                font-size: 1rem;
+            }
+
+            .question {
+                font-size: 1.6rem;
+            }
+
+            .btn-yes, .btn-no {
+                padding: 12px 35px;
+                font-size: 1.1rem;
+            }
+
+            .celebration h1 {
+                font-size: 2.5rem;
+            }
+
+            .celebration p {
+                font-size: 1.3rem;
+            }
+
+            .celebration .emoji-big {
+                font-size: 3.5rem;
+            }
+
+            .card::before {
+                font-size: 45px;
+                top: -25px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+        }
+
+        /* ============================================
+           💫 ADDITIONAL ROMANTIC EFFECTS
+           ============================================ */
+        .glow-effect {
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow: 
+                    0 25px 60px rgba(255, 77, 109, 0.3),
+                    0 0 100px rgba(255, 133, 162, 0.2);
+            }
+            to {
+                box-shadow: 
+                    0 25px 80px rgba(255, 77, 109, 0.5),
+                    0 0 120px rgba(255, 133, 162, 0.4);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ============================================
+         ✨ Sparkles Background
+         ============================================ -->
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- ============================================
+         💕 Floating Hearts Background
+         ============================================ -->        git remote add origin https://github.com/YOUR_USERNAME/valentine-sambhavi.git
+        git push -u origin main
+    <div class="hearts-container" id="hearts-container"></div>
+
+    <!-- ============================================
+         💌 Main Proposal Card
+         ============================================ -->
+    <div class="card glow-effect">
+        <h1 class="greeting">💕 Hey Sambhavi 💕</h1>
+        <p class="message">
+            💖 You make my world brighter... 💖<br>
+            💗 Every moment with you is magical 💗<br>
+            💓 My heart beats only for you 💓
+        </p>
+        <h2 class="question">💝 Will you be my Valentine? 💝</h2>
+        
+        <div class="buttons" id="buttons-container">
+            <button class="btn-yes" id="btn-yes">💖 Yes 💖</button>
+            <button class="btn-no" id="btn-no">💔 No</button>
+        </div>
+    </div>
+
+    <!-- ============================================
+         🎉 Celebration Overlay
+         ============================================ -->
+    <div class="celebration" id="celebration">
+        <div class="confetti-container" id="confetti-container"></div>
+        <div class="celebration-content">
+            <h1>💖 Yayyy!! 💖</h1>
+            <p>💕 I knew you'd say YES 💕</p>
+            <p>💗 Happy Valentine's Day 💗</p>
+            <p style="font-size: 2.5rem; color: #ff4d6d;">💝 Sambhavi 💝</p>
+            <div class="emoji-big">💖💕💖</div>
+        </div>
+    </div>
+
+    <script>
+        // ============================================
+        // 🎯 DOM ELEMENTS
+        // ============================================
+        const btnYes = document.getElementById('btn-yes');
+        const btnNo = document.getElementById('btn-no');
+        const buttonsContainer = document.getElementById('buttons-container');
+        const celebration = document.getElementById('celebration');
+        const confettiContainer = document.getElementById('confetti-container');
+        const heartsContainer = document.getElementById('hearts-container');
+        const sparklesContainer = document.getElementById('sparkles');
+
+        // ============================================
+        // 🎮 GAME STATE
+        // ============================================
+        let escapeSpeed = 150; // Initial escape distance
+        let escapeAttempts = 0;
+        const maxSpeed = 400; // Maximum escape distance
+
+        // ============================================
+        // ✨ CREATE SPARKLES
+        // ============================================
+        function createSparkles() {
+            for (let i = 0; i < 50; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                sparkle.style.left = Math.random() * 100 + '%';
+                sparkle.style.top = Math.random() * 100 + '%';
+                sparkle.style.animationDelay = Math.random() * 3 + 's';
+                sparkle.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                sparklesContainer.appendChild(sparkle);
+            }
+        }
+
+        // ============================================
+        // 💕 CREATE FLOATING HEARTS
+        // ============================================
+        function createFloatingHearts() {
+            const hearts = ['💖', '💕', '💗', '💓', '💝', '❤️', '💘', '💞', '♥️', '🩷', '🩵', '💟'];
+            
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'floating-heart';
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+                heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+                heartsContainer.appendChild(heart);
+
+                // Remove heart after animation
+                setTimeout(() => {
+                    heart.remove();
+                }, 7000);
+            }, 300);
+        }
+
+        // ============================================
+        // 🏃 NO BUTTON ESCAPE LOGIC
+        // ============================================
+        function moveNoButton() {
+            escapeAttempts++;
+            
+            // Increase speed with each attempt (more frustrating fun!)
+            escapeSpeed = Math.min(escapeSpeed + 30, maxSpeed);
+
+            // Get viewport dimensions
+            const viewportWidth = window.innerWidth;
+            const viewportHeight = window.innerHeight;
+            
+            // Get button dimensions
+            const btnRect = btnNo.getBoundingClientRect();
+            
+            // Calculate new random position
+            let newX, newY;
+            let attempts = 0;
+            
+            do {
+                // Random position within viewport
+                newX = Math.random() * (viewportWidth - btnRect.width - 40) + 20;
+                newY = Math.random() * (viewportHeight - btnRect.height - 40) + 20;
+                attempts++;
+            } while (attempts < 10 && isNearYesButton(newX, newY));
+
+            // Apply the new position with style
+            btnNo.style.position = 'fixed';
+            btnNo.style.left = newX + 'px';
+            btnNo.style.top = newY + 'px';
+            btnNo.style.transition = 'all 0.2s ease-out';
+            
+            // Add some rotation for fun
+            const rotation = (Math.random() - 0.5) * 30;
+            btnNo.style.transform = `rotate(${rotation}deg)`;
+
+            // Show playful messages after several attempts
+            if (escapeAttempts === 5) {
+                btnNo.textContent = '� Nope!';
+            } else if (escapeAttempts === 10) {
+                btnNo.textContent = '💔 Can\'t catch me!';
+            } else if (escapeAttempts === 15) {
+                btnNo.textContent = '💔 Too slow!';
+            } else if (escapeAttempts >= 20) {
+                btnNo.textContent = '💖 Just say YES! 💖';
+            }
+        }
+
+        // Check if position is too close to Yes button
+        function isNearYesButton(x, y) {
+            const yesRect = btnYes.getBoundingClientRect();
+            const distance = Math.sqrt(
+                Math.pow(x - yesRect.left, 2) + 
+                Math.pow(y - yesRect.top, 2)
+            );
+            return distance < 150;
+        }
+
+        // ============================================
+        // 🖱️ NO BUTTON EVENT LISTENERS
+        // ============================================
+        
+        // Desktop hover event
+        btnNo.addEventListener('mouseenter', (e) => {
+            e.preventDefault();
+            moveNoButton();
+        });
+
+        // Mobile touch event
+        btnNo.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            moveNoButton();
+        }, { passive: false });
+
+        // Prevent click on No button
+        btnNo.addEventListener('click', (e) => {
+            e.preventDefault();
+            moveNoButton();
+        });
+
+        // ============================================
+        // 🎊 CREATE CONFETTI
+        // ============================================
+        function createConfetti() {
+            const colors = ['#ff4d6d', '#ff85a2', '#ffd6e0', '#c77dff', '#e0aaff', '#ffd700', '#ff1744'];
+            const shapes = ['💖', '❤️', '💕', '✨', '🌹', '💗', '🎉'];
+            
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    
+                    // Randomly choose between emoji or colored square
+                    if (Math.random() > 0.5) {
+                        confetti.textContent = shapes[Math.floor(Math.random() * shapes.length)];
+                        confetti.style.fontSize = (Math.random() * 20 + 15) + 'px';
+                    } else {
+                        confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                        confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                    }
+                    
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.animationDuration = (Math.random() * 2 + 3) + 's';
+                    confetti.style.animationDelay = Math.random() * 0.5 + 's';
+                    
+                    confettiContainer.appendChild(confetti);
+
+                    // Remove after animation
+                    setTimeout(() => {
+                        confetti.remove();
+                    }, 5000);
+                }, i * 30);
+            }
+        }
+
+        // ============================================
+        // ✅ YES BUTTON - CELEBRATION TIME!
+        // ============================================
+        btnYes.addEventListener('click', () => {
+            // Show celebration overlay
+            celebration.classList.add('show');
+            
+            // Create confetti explosion
+            createConfetti();
+            
+            // Keep creating confetti periodically
+            setInterval(createConfetti, 4000);
+
+            // Create celebration hearts
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'floating-heart';
+                heart.textContent = ['💖', '❤️', '💕', '💗', '💝'][Math.floor(Math.random() * 5)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.fontSize = (Math.random() * 30 + 20) + 'px';
+                heart.style.zIndex = '1002';
+                heart.style.position = 'fixed';
+                celebration.appendChild(heart);
+
+                setTimeout(() => {
+                    heart.remove();
+                }, 6000);
+            }, 300);
+        });
+
+        // ============================================
+        // 🚀 INITIALIZE
+        // ============================================
+        document.addEventListener('DOMContentLoaded', () => {
+            createSparkles();
+            createFloatingHearts();
+        });
+
+        // ============================================
+        // 📱 HANDLE WINDOW RESIZE
+        // ============================================
+        window.addEventListener('resize', () => {
+            // Reset No button position if it goes off screen
+            const btnRect = btnNo.getBoundingClientRect();
+            if (btnRect.right > window.innerWidth || btnRect.bottom > window.innerHeight) {
+                btnNo.style.left = '50%';
+                btnNo.style.top = '50%';
+                btnNo.style.transform = 'translate(-50%, -50%)';
+            }
+        });
+    </script>
+</body>
+</html>
