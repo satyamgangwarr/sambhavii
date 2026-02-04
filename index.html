@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>💖💕💗 A Special Question for Sambhavi 💗💕💖</title>
     
-    <!-- Google Fonts - Romantic Handwritten Style -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
@@ -44,6 +43,7 @@
             background-size: 400% 400%;
             animation: gradientShift 15s ease infinite;
             overflow: hidden;
+            /* Custom Cursor */
             cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff4d6d' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E") 12 12, auto;
         }
 
@@ -496,25 +496,15 @@
     </style>
 </head>
 <body>
-    <!-- ============================================
-         ✨ Sparkles Background
-         ============================================ -->
     <div class="sparkles" id="sparkles"></div>
 
-    <!-- ============================================
-         💕 Floating Hearts Background
-         ============================================ -->
-        git push -u origin main
     <div class="hearts-container" id="hearts-container"></div>
 
-    <!-- ============================================
-         💌 Main Proposal Card
-         ============================================ -->
     <div class="card glow-effect">
         <h1 class="greeting">💕 Hey Sambhavi 💕</h1>
         <p class="message">
-            💖 You make my world brighter... 💖<br>
-            💗 Every moment with you is magical 💗<br>
+            💖 You make my world brighter... 💖<br><br>
+            💗 Every moment with you is magical 💗<br><br>
             💓 My heart beats only for you 💓
         </p>
         <h2 class="question">💝 Will you be my Valentine? 💝</h2>
@@ -525,9 +515,6 @@
         </div>
     </div>
 
-    <!-- ============================================
-         🎉 Celebration Overlay
-         ============================================ -->
     <div class="celebration" id="celebration">
         <div class="confetti-container" id="confetti-container"></div>
         <div class="celebration-content">
@@ -634,7 +621,7 @@
 
             // Show playful messages after several attempts
             if (escapeAttempts === 5) {
-                btnNo.textContent = '� Nope!';
+                btnNo.textContent = '😅 Nope!';
             } else if (escapeAttempts === 10) {
                 btnNo.textContent = '💔 Can\'t catch me!';
             } else if (escapeAttempts === 15) {
